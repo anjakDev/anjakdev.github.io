@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-12-02T18:42:38Z",
+  "generatedAt": "2026-12-03T22:26:05Z",
   "feeds": {
-    "total": 15,
+    "total": 16,
     "categories": 1
   },
   "recentReads": [
+    {
+      "title": "datasette 1.0a47",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "feedTitle": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-02T20:09:05Z",
+      "readingTime": 1
+    },
+    {
+      "title": "Action Required!",
+      "url": "https://kill-the-newsletter.com/feeds/1h3sj42e7tues0lsy8q42wy78x67384ns5tbiw0m/entries/9lt8tfue8epn1d1ez3dl3msgtq5rpri3c55gvez1.html",
+      "feedTitle": "FS | Brain Food",
+      "publishedAt": "2026-12-03T12:23:33.166Z",
+      "readingTime": 1
+    },
+    {
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "feedTitle": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-02T23:59:03Z",
+      "readingTime": 1
+    },
+    {
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "feedTitle": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-03T05:06:41Z",
+      "readingTime": 1
+    },
     {
       "title": "The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)",
       "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
       "feedTitle": "The Pragmatic Engineer",
       "publishedAt": "2026-11-24T19:16:38Z",
       "readingTime": 24
-    },
-    {
-      "title": "🌀🗞 The FLUX Review, Ep. 260",
-      "url": "https://read.fluxcollective.org/p/260",
-      "feedTitle": "🌀🗞 The FLUX Review",
-      "publishedAt": "2026-11-20T01:05:30Z",
-      "readingTime": 7
-    },
-    {
-      "title": "Fragments: November 20",
-      "url": "https://martinfowler.com/fragments/2026-11-20.html",
-      "feedTitle": "Martin Fowler",
-      "publishedAt": "2026-11-20T18:38:00Z",
-      "readingTime": 6
-    },
-    {
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-      "feedTitle": "Simon Willison's Weblog",
-      "publishedAt": "2026-11-24T16:53:59Z",
-      "readingTime": 2
-    },
-    {
-      "title": "how to avoid bad decisions (when you're exhausted)",
-      "url": "https://kill-the-newsletter.com/feeds/251yxk3n29hprrv3ta5h0laka8lkvcpk9dvobx6s/entries/p29em21wt18lp98v9ysm9f2rkj94i2515w787yec.html",
-      "feedTitle": "Arnold's Pump Club",
-      "publishedAt": "2026-11-24T11:04:47.795Z",
-      "readingTime": 10
     }
   ]
 }
