@@ -1,10 +1,24 @@
 {
-  "generatedAt": "2026-12-04T11:45:12Z",
+  "generatedAt": "2026-12-05T04:50:49Z",
   "feeds": {
     "total": 16,
     "categories": 1
   },
   "recentReads": [
+    {
+      "title": "PHP's Laravel framework comes to Go",
+      "url": "https://golangweekly.com/issues/627",
+      "feedTitle": "Golang Weekly",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "readingTime": 4
+    },
+    {
+      "title": "Weekly wisdom",
+      "url": "https://kill-the-newsletter.com/feeds/251yxk3n29hprrv3ta5h0laka8lkvcpk9dvobx6s/entries/yykkr8mvmlp6w5znjzd6ywd0n88c066pn9q611vj.html",
+      "feedTitle": "Arnold's Pump Club",
+      "publishedAt": "2026-12-04T11:05:56.384Z",
+      "readingTime": 10
+    },
     {
       "title": "datasette 1.0a47",
       "url": "https://simonwillison.net/2026/Dec/2/datasette/",
@@ -25,20 +39,6 @@
       "feedTitle": "Simon Willison's Weblog",
       "publishedAt": "2026-12-02T23:59:03Z",
       "readingTime": 1
-    },
-    {
-      "title": "Quoting Matthew Prince",
-      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-      "feedTitle": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-03T05:06:41Z",
-      "readingTime": 1
-    },
-    {
-      "title": "The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)",
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
-      "feedTitle": "The Pragmatic Engineer",
-      "publishedAt": "2026-11-24T19:16:38Z",
-      "readingTime": 24
     }
   ]
 }
