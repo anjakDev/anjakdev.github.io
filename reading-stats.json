@@ -1,10 +1,17 @@
 {
-  "generatedAt": "2026-12-07T04:47:39Z",
+  "generatedAt": "2026-12-08T08:45:29Z",
   "feeds": {
     "total": 16,
     "categories": 1
   },
   "recentReads": [
+    {
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "feedTitle": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-07T05:33:18Z",
+      "readingTime": 1
+    },
     {
       "title": "Fragments: December  5",
       "url": "https://martinfowler.com/fragments/2026-12-05.html",
@@ -31,13 +38,6 @@
       "url": "https://simonwillison.net/2026/Dec/2/datasette/",
       "feedTitle": "Simon Willison's Weblog",
       "publishedAt": "2026-12-02T20:09:05Z",
-      "readingTime": 1
-    },
-    {
-      "title": "Action Required!",
-      "url": "https://kill-the-newsletter.com/feeds/1h3sj42e7tues0lsy8q42wy78x67384ns5tbiw0m/entries/9lt8tfue8epn1d1ez3dl3msgtq5rpri3c55gvez1.html",
-      "feedTitle": "FS | Brain Food",
-      "publishedAt": "2026-12-03T12:23:33.166Z",
       "readingTime": 1
     }
   ]
