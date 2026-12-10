@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2026-12-09T08:06:29Z",
+  "generatedAt": "2026-12-10T11:42:04Z",
   "feeds": {
     "total": 16,
     "categories": 1
   },
   "recentReads": [
     {
-      "title": "LLM UI Smells & How to Avoid Them",
-      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "title": "What’s a “software factory” anyway?",
+      "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+      "feedTitle": "The Pragmatic Engineer",
+      "publishedAt": "2026-12-08T16:59:28Z",
+      "readingTime": 12
+    },
+    {
+      "title": "Making sites using Cloudflare easier to find",
+      "url": "https://blog.cloudflare.com/ai-discovery/",
+      "feedTitle": "The Cloudflare Blog",
+      "publishedAt": "2026-12-08T19:06:08Z",
+      "readingTime": 6
+    },
+    {
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
       "feedTitle": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-07T05:33:18Z",
+      "publishedAt": "2026-12-08T19:17:25Z",
       "readingTime": 1
     },
     {
-      "title": "Fragments: December  5",
-      "url": "https://martinfowler.com/fragments/2026-12-05.html",
-      "feedTitle": "Martin Fowler",
-      "publishedAt": "2026-12-05T14:40:00Z",
-      "readingTime": 7
+      "title": "Did Google Break Their Hardware Security Keys?",
+      "url": "https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys",
+      "feedTitle": "Aphyr: Posts",
+      "publishedAt": "2026-12-08T21:29:05Z",
+      "readingTime": 5
     },
     {
-      "title": "PHP's Laravel framework comes to Go",
-      "url": "https://golangweekly.com/issues/627",
-      "feedTitle": "Golang Weekly",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "readingTime": 4
-    },
-    {
-      "title": "Weekly wisdom",
-      "url": "https://kill-the-newsletter.com/feeds/251yxk3n29hprrv3ta5h0laka8lkvcpk9dvobx6s/entries/yykkr8mvmlp6w5znjzd6ywd0n88c066pn9q611vj.html",
-      "feedTitle": "Arnold's Pump Club",
-      "publishedAt": "2026-12-04T11:05:56.384Z",
-      "readingTime": 10
-    },
-    {
-      "title": "datasette 1.0a47",
-      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "title": "Earshot: speech to text that stays on your device",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
       "feedTitle": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-02T20:09:05Z",
+      "publishedAt": "2026-12-08T22:38:00Z",
       "readingTime": 1
     }
   ]
