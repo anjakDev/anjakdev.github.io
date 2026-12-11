@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-12-10T11:42:04Z",
+  "generatedAt": "2026-12-11T12:26:10Z",
   "feeds": {
     "total": 16,
     "categories": 1
   },
   "recentReads": [
     {
-      "title": "What’s a “software factory” anyway?",
-      "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
-      "feedTitle": "The Pragmatic Engineer",
-      "publishedAt": "2026-12-08T16:59:28Z",
-      "readingTime": 12
-    },
-    {
-      "title": "Making sites using Cloudflare easier to find",
-      "url": "https://blog.cloudflare.com/ai-discovery/",
+      "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
+      "url": "https://blog.cloudflare.com/nginx2root/",
       "feedTitle": "The Cloudflare Blog",
-      "publishedAt": "2026-12-08T19:06:08Z",
-      "readingTime": 6
+      "publishedAt": "2026-11-20T01:58:29Z",
+      "readingTime": 18
     },
     {
-      "title": "Quoting Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "title": "PostgreSQL 19 Released",
+      "url": "https://simonwillison.net/2026/Nov/19/postgresql-19/",
       "feedTitle": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-08T19:17:25Z",
+      "publishedAt": "2026-11-19T20:43:57Z",
+      "readingTime": 2
+    },
+    {
+      "title": "Quoting Daniel Stenberg",
+      "url": "https://simonwillison.net/2026/Nov/18/daniel-stenberg/",
+      "feedTitle": "Simon Willison's Weblog",
+      "publishedAt": "2026-11-18T15:58:27Z",
       "readingTime": 1
     },
     {
-      "title": "Did Google Break Their Hardware Security Keys?",
-      "url": "https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys",
+      "title": "One Go GUI app, built five ways",
+      "url": "https://golangweekly.com/issues/625",
+      "feedTitle": "Golang Weekly",
+      "publishedAt": "2026-11-20T00:00:00Z",
+      "readingTime": 4
+    },
+    {
+      "title": "RIP, Kovacs",
+      "url": "https://aphyr.com/posts/432-rip-kovacs",
       "feedTitle": "Aphyr: Posts",
-      "publishedAt": "2026-12-08T21:29:05Z",
-      "readingTime": 5
-    },
-    {
-      "title": "Earshot: speech to text that stays on your device",
-      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
-      "feedTitle": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-08T22:38:00Z",
-      "readingTime": 1
+      "publishedAt": "2026-12-01T10:26:04Z",
+      "readingTime": 6
     }
   ]
 }
