@@ -1,10 +1,24 @@
 {
-  "generatedAt": "2026-12-14T11:09:46Z",
+  "generatedAt": "2026-12-15T17:11:10Z",
   "feeds": {
     "total": 16,
     "categories": 1
   },
   "recentReads": [
+    {
+      "title": "Monday motivation: there are no shortcuts",
+      "url": "https://kill-the-newsletter.com/feeds/251yxk3n29hprrv3ta5h0laka8lkvcpk9dvobx6s/entries/q8tffl3dl6w2av4c748rrchjuzhe5w0lknk3lt3y.html",
+      "feedTitle": "Arnold's Pump Club",
+      "publishedAt": "2026-12-14T11:06:57.676Z",
+      "readingTime": 12
+    },
+    {
+      "title": "Brain Food: Humility and Self-awareness",
+      "url": "https://kill-the-newsletter.com/feeds/1h3sj42e7tues0lsy8q42wy78x67384ns5tbiw0m/entries/99lkvu96zemdw8oukxy5trcwho1dfor14uy0a7i0.html",
+      "feedTitle": "FS | Brain Food",
+      "publishedAt": "2026-12-13T10:44:21.296Z",
+      "readingTime": 5
+    },
     {
       "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
       "url": "https://blog.cloudflare.com/pq-your-domain/",
@@ -25,20 +39,6 @@
       "feedTitle": "Simon Willison's Weblog",
       "publishedAt": "2026-11-19T20:43:57Z",
       "readingTime": 2
-    },
-    {
-      "title": "Quoting Daniel Stenberg",
-      "url": "https://simonwillison.net/2026/Nov/18/daniel-stenberg/",
-      "feedTitle": "Simon Willison's Weblog",
-      "publishedAt": "2026-11-18T15:58:27Z",
-      "readingTime": 1
-    },
-    {
-      "title": "One Go GUI app, built five ways",
-      "url": "https://golangweekly.com/issues/625",
-      "feedTitle": "Golang Weekly",
-      "publishedAt": "2026-11-20T00:00:00Z",
-      "readingTime": 4
     }
   ]
 }
