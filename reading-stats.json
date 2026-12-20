@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T02:48:44Z",
+  "generatedAt": "2026-12-20T02:30:43Z",
   "feeds": {
     "total": 16,
     "categories": 1
@@ -34,11 +34,11 @@
       "readingTime": 18
     },
     {
-      "title": "PostgreSQL 19 Released",
-      "url": "https://simonwillison.net/2026/Nov/19/postgresql-19/",
-      "feedTitle": "Simon Willison's Weblog",
-      "publishedAt": "2026-11-19T20:43:57Z",
-      "readingTime": 2
+      "title": "One Go GUI app, built five ways",
+      "url": "https://golangweekly.com/issues/625",
+      "feedTitle": "Golang Weekly",
+      "publishedAt": "2026-11-20T00:00:00Z",
+      "readingTime": 4
     }
   ]
 }
