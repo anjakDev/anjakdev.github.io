@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:58:28Z",
+  "generatedAt": "2027-01-01T04:13:37Z",
   "feeds": {
     "total": 16,
     "categories": 1
@@ -27,17 +27,17 @@
       "readingTime": 13
     },
     {
-      "title": "RIP, Kovacs",
-      "url": "https://aphyr.com/posts/432-rip-kovacs",
-      "feedTitle": "Aphyr: Posts",
-      "publishedAt": "2026-12-01T10:26:04Z",
-      "readingTime": 6
+      "title": "What we learned from scaling Git to 40 million repos in 3 months",
+      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+      "feedTitle": "The Cloudflare Blog",
+      "publishedAt": "2026-12-10T14:02:57Z",
+      "readingTime": 8
     },
     {
-      "title": "AT Protocol: The Spaces Public Beta is Now Live",
-      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
-      "feedTitle": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-01T20:48:54Z",
+      "title": "Action Required!",
+      "url": "https://kill-the-newsletter.com/feeds/1h3sj42e7tues0lsy8q42wy78x67384ns5tbiw0m/entries/9lt8tfue8epn1d1ez3dl3msgtq5rpri3c55gvez1.html",
+      "feedTitle": "FS | Brain Food",
+      "publishedAt": "2026-12-03T12:23:33.166Z",
       "readingTime": 1
     }
   ]
